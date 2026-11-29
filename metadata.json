@@ -1,0 +1,6 @@
+{
+  "name": "JPvocab",
+  "description": "Японско-русский словарь и карточки JLPT с настройками скрытия кандзи и каны",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
